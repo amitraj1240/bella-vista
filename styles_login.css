@@ -77,7 +77,7 @@ login-section {
 }
 
 /* New User / Signup Link Styles */
-..signup-link {
+.signup-link {
     margin-top: 20px;
     font-size: 0.9rem;
     color: #555;
